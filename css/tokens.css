@@ -1,0 +1,98 @@
+/* ==========================================================================
+   DESIGN TOKENS — Eke Timileyin | Digital Solutions Architect
+   Cool architectural system: slate-white canvas, deep ink, and studio teal.
+   ========================================================================== */
+
+:root {
+  /* Surface & Canvas (Cool Slate) */
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --bg-muted: #e2e8f0;
+  --bg-dark: #0b1114;
+  --bg-dark-elevated: #11191e;
+  --bg-dark-subtle: #182229;
+
+  /* Ink & Typography Colors (WCAG AA+ verified) */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-on-dark: #f8fafc;
+  --text-on-dark-secondary: #cbd5e1;
+  --text-on-dark-muted: #94a3b8;
+
+  /* Signature Brand Accent */
+  --accent: #0b6366;
+  --accent-hover: #084c4e;
+  --accent-light: #0d7a7e;
+  --accent-soft: rgba(11, 99, 102, 0.08);
+  --accent-soft-strong: rgba(11, 99, 102, 0.14);
+  --accent-border: rgba(11, 99, 102, 0.28);
+
+  /* Semantic Status */
+  --status-success: #0f766e;
+  --status-success-bg: #ecfdf5;
+  --status-warning: #0369a1;
+  --status-warning-bg: #f0f9ff;
+  --status-error: #b91c1c;
+  --status-error-bg: #fef2f2;
+
+  /* Hairlines & Borders */
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-dark-strong: rgba(255, 255, 255, 0.24);
+
+  /* Typography Families (Unvibe-compliant) */
+  --font-display: 'Sora', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: clamp(1.375rem, 2vw, 1.625rem);
+  --text-3xl: clamp(1.75rem, 3vw, 2.375rem);
+  --text-4xl: clamp(2.125rem, 4vw, 3.125rem);
+  --text-hero: clamp(2.35rem, 4.8vw, 3.9rem);
+
+  /* 8px Spacing Rhythm */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 5.5rem;
+  --space-16: 7.5rem;
+
+  /* Layout Constraints */
+  --container-max: 1240px;
+  --container-narrow: 860px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --nav-height: 76px;
+
+  /* Restrained Architectural Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Subtle Precision Elevation */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 24px 56px rgba(15, 23, 42, 0.10), 0 4px 12px rgba(15, 23, 42, 0.05);
+
+  /* Motion Timing (150-400ms) */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 380ms;
+}

@@ -1,123 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./index.css">
-    <link rel="stylesheet" href="fontawesome-free/fontawesome-free-6.0.0-beta2-web/css/all.css">
-    <title>Homepage</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eke Timileyin — Digital Solutions Architect | Websites, Funnels &amp; AI Automation</title>
+  <meta name="description" content="Eke Timileyin Marvelous is a Digital Solutions Architect helping businesses grow through strategic website design, conversion-focused sales funnels, AI-powered advertising, and intelligent workflow automation.">
+  <meta property="og:title" content="Eke Timileyin — Digital Solutions Architect">
+  <meta property="og:description" content="Building digital experiences that move businesses forward through strategic website design, conversion funnels, AI advertising, and automation.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://eke-sims.github.io/images/portrait-eke.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@Timileyin_react">
+  <link rel="icon" type="image/png" href="./images/favicon.png">
+  <link rel="apple-touch-icon" href="./images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Eke Timileyin Marvelous",
+    "jobTitle": "Digital Solutions Architect",
+    "url": "https://eke-sims.github.io/",
+    "sameAs": [
+      "https://github.com/Eke-sims",
+      "https://twitter.com/Timileyin_react"
+    ],
+    "knowsAbout": [
+      "Website Design and Development",
+      "Sales Funnels and Conversion Systems",
+      "GoHighLevel",
+      "AI-Powered Advertising",
+      "Digital Marketing",
+      "Workflow Automation"
+    ]
+  }
+  </script>
 </head>
 <body>
-    <!--navigation bar-->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header"></header>
 
-    <section class="s1">
-        <div class="main-container" id="nav-bar">
-            <div class="logo-container">
-                <h2><a href="./index.html">GOODBOYTIMZ</a></h2>
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-heading">Building Digital Experiences That Move Businesses Forward.</h1>
+          <p class="lead">
+            I help businesses turn ideas into effective digital solutions through strategic website design, conversion-focused sales funnels, AI-powered advertising, and intelligent automation.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--lg" href="./portfolio.html">
+              Explore My Work
+              <svg class="icon-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="10" x2="16" y2="10"/><polyline points="11 5 16 10 11 15"/></svg>
+            </a>
+            <a class="btn btn--secondary btn--lg" href="./contact.html">
+              Let's Talk
+            </a>
+          </div>
+
+          <div class="hero-pillars" aria-label="Core Focus Areas">
+            <div>
+              <div class="hero-pillar__label">Presence</div>
+              <div class="hero-pillar__value">Websites &amp; Flagships</div>
             </div>
-            <div class="openMenu"><i class="fa fa-bars"></i></div>
-            <div class="links-container">
-                <a href="./index.html">Home</a>
-                <a href="blog.html">Blog</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="portfolio.html">Portfolio</a>
-                <div class="closeMenu"><i class="fa fa-times"></i></div>
-                <span class="icons"> 
-                    <i class="fab fa-facebook"></i>
-                    <i class="fab fa-instagram"></i>
-                    <i class="fab fa-twitter"></i>
-                    <i class="fab fa-github"></i>
-                </span>
+            <div>
+              <div class="hero-pillar__label">Acquisition</div>
+              <div class="hero-pillar__value">Funnels &amp; AI Creative</div>
             </div>
+            <div>
+              <div class="hero-pillar__label">Operations</div>
+              <div class="hero-pillar__value">CRM &amp; AI Automation</div>
+            </div>
+          </div>
         </div>
+
+        <!-- Three.js 3D Portrait Stage -->
+        <aside id="hero-3d-stage" class="hero-3d-stage" aria-label="Interactive 3D portrait of Eke Timileyin Marvelous">
+          <canvas class="hero-3d-canvas" aria-hidden="true"></canvas>
+          <img class="hero-3d-fallback" src="./images/portrait-eke.png" alt="Portrait of Eke Timileyin Marvelous, Digital Solutions Architect" width="796" height="1024">
+          <div class="hero-3d-caption">
+            <span>Eke Timileyin Marvelous</span>
+            <span>Digital Solutions Architect</span>
+          </div>
+        </aside>
+      </div>
     </section>
 
-    <!--Introduction section-->
-
-    <section class="s2">
-        <div class="main-container" id="introduction-section">   
-            <h2 class="heading"><strong>Welcome To My Website</strong></h2>
-            <div class="left-card card">
-                <img class="profile-img" alt="profile-picture" src="./images/Anonymous.jpg">
-                <div class="name">
-                    <h3>Eke Timileyin Marvelous</h3>
-                    <p class="h5p">Frontend Developer</p>
-                </div>
-            </div>
-            <div class="right-card card">
-                <div id="preview">
-                    <h3>What I Do</h3>
-                    <p>I am an aspiring front-end developer, specialized in HTML, CSS, JAVASCRIPT & React.JS</p>
-                </div>
-            </div>
+    <!-- Selected Work Section -->
+    <section class="section" aria-labelledby="selected-work-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div class="section-header__copy">
+            <h2 id="selected-work-heading">Selected Work &amp; Case Concepts</h2>
+            <p>
+              Each case study outlines the commercial challenge, strategic direction, and digital architecture behind the solution. Concept projects are clearly labelled.
+            </p>
+          </div>
+          <a class="text-link" href="./portfolio.html">
+            Explore Full Portfolio
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="10" x2="16" y2="10"/><polyline points="11 5 16 10 11 15"/></svg>
+          </a>
         </div>
+
+        <div id="selected-work-grid" class="projects-grid"></div>
+      </div>
     </section>
 
-    <!--Blog & Articles section-->
-
-    <section class="s1">
-        <div class="main-container" id="blog-section">
-            <h2 class="heading"><strong>Blog-Portfolio</strong></h2>
-            <div class="left-column column">
-                <img src="./images/Wizkid.png" alt="picture of Wizkid">
-                <div class="details">
-                    <h4>Is wizkid the greatest?</h4>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                        Eaque, accusantium iure distinctio sapiente ipsam quos commodi quo doloribus. Tempora, cum.
-                    </p>
-                    <button><a target='_blank' href="#">Read more -></a></button>
-                </div>
-            </div>
-            <div class="center-column column">
-                <img src="./images/3.jpg" alt="NFT-art">
-                <div class="details">
-                    <h4>NFT Collection</h4>
-                    <p>This is a personal project that allows a user to store a NFT collection on their personal
-                        website without having the need to go on opensea
-                    </p>
-                    <button><a target='_blank' href="https://github.com/Eke-sims/afro-gods">Github -></a></button>
-                </div>
-            </div>
-            <div class="right-column column">
-                <img src="./images/Nipsey1-01.png" alt="picture of Nipsey">
-                <div class="details">
-                    <h4>Nipsey's death</h4>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                        Eaque, accusantium iure distinctio sapiente ipsam quos commodi quo doloribus. Tempora, cum.
-                    </p>
-                    <button><a target='_blank' href="#">Read more -></a></button>
-                </div>
-            </div>
+    <!-- Services Overview Section -->
+    <section class="section section--subtle" aria-labelledby="services-overview-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div class="section-header__copy">
+            <h2 id="services-overview-heading">Interconnected Digital Solutions</h2>
+            <p>
+              I do not just create isolated digital assets. I design connected systems that help businesses communicate clearly, convert enquiries, and operate with less manual friction.
+            </p>
+          </div>
+          <a class="text-link" href="./services.html">
+            Detailed Service Breakdown
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="10" x2="16" y2="10"/><polyline points="11 5 16 10 11 15"/></svg>
+          </a>
         </div>
+
+        <div id="services-overview-grid" class="services-overview-grid"></div>
+      </div>
     </section>
 
-    <!--Quotes section-->
-
-    <section class="s2">
-        <div class="main-container" id="qoute-section">
-            <h3>"It might be a slow process but quitting won't make it faster"</h3>
+    <!-- Why Work With Me Section -->
+    <section class="section" aria-labelledby="why-me-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="why-me-heading">Why Work With Me</h2>
+          <p>
+            Clients work with me when they want strategic thinking paired with reliable execution—without agency bloat or guesswork.
+          </p>
         </div>
+
+        <div id="principles-grid" class="principles-grid"></div>
+      </div>
     </section>
 
-    <!--Social media contact section-->
-
-    <section class="s1">
-        <div class="main-container" id="socials-container">
-            <i class="fab fa-facebook fa-2xl"></i>
-            <i class="fab fa-instagram fa-2xl"></i>
-            <i class="fab fa-twitter fa-2xl"></i>
-            <i class="fab fa-github fa-2xl"></i>
+    <!-- Process Section -->
+    <section class="section section--subtle" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="process-heading">A Structured Four-Step Process</h2>
+          <p>
+            From initial discovery to refinement, every engagement follows a transparent sequence built around measurable clarity.
+          </p>
         </div>
+
+        <div id="process-grid" class="process-grid"></div>
+      </div>
     </section>
 
-    <!--Page footer-->
+    <!-- Closing CTA -->
+    <section id="closing-cta"></section>
+  </main>
 
-    <section class="footer">
-        <div class="main-container" id="footer">
-            <i><p>&copy; Timileyin Eke</p></i>
-        </div>
-    </section>
-    <script src="script.js"></script>
+  <footer id="site-footer"></footer>
+  <script type="module" src="./js/pages/home.js"></script>
 </body>
 </html>

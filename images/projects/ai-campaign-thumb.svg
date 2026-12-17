@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="AI-powered advertising creative system concept">
+  <rect width="1200" height="750" fill="#111315"/>
+  <g stroke="#1E2429" stroke-width="1">
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="400" y1="0" x2="400" y2="750"/>
+    <line x1="800" y1="0" x2="800" y2="750"/>
+  </g>
+  <text x="90" y="98" fill="#5EEAD4" font-family="monospace" font-size="12" letter-spacing="1.5">AI ADVERTISING &amp; CREATIVE SYSTEM CONCEPT</text>
+  <text x="90" y="136" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="28">Modular Ad Creative Matrix — 3 Funnel Angles</text>
+  <!-- Card 1: Hook Creative -->
+  <rect x="90" y="186" width="318" height="476" rx="12" fill="#181D21" stroke="#2D353C"/>
+  <rect x="114" y="210" width="270" height="240" rx="8" fill="#0B6366"/>
+  <text x="138" y="252" fill="#CCFBF1" font-family="monospace" font-size="11">ANGLE A / PROBLEM HOOK</text>
+  <text x="138" y="302" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="26">Stop Guessing</text>
+  <text x="138" y="336" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="26">Your Skincare.</text>
+  <rect x="138" y="378" width="122" height="34" rx="5" fill="#FFFFFF"/>
+  <text x="199" y="399" text-anchor="middle" fill="#111315" font-family="sans-serif" font-weight="600" font-size="11">Take 60s Quiz</text>
+  <text x="114" y="492" fill="#FFFFFF" font-family="sans-serif" font-weight="600" font-size="16">Top-of-Funnel Paid Social</text>
+  <text x="114" y="520" fill="#9CA3AF" font-family="sans-serif" font-size="13">AI-assisted art direction + rapid</text>
+  <text x="114" y="540" fill="#9CA3AF" font-family="sans-serif" font-size="13">headline variants for Meta &amp; TikTok.</text>
+  <rect x="114" y="588" width="270" height="44" rx="6" fill="#111315" stroke="#2D353C"/>
+  <text x="134" y="615" fill="#5EEAD4" font-family="monospace" font-size="11">FORMAT: 4:5 FEED + 9:16 REELS</text>
+  <!-- Card 2: Comparison Creative -->
+  <rect x="441" y="186" width="318" height="476" rx="12" fill="#181D21" stroke="#2D353C"/>
+  <rect x="465" y="210" width="270" height="240" rx="8" fill="#FAF9F6"/>
+  <text x="489" y="252" fill="#0B6366" font-family="monospace" font-size="11">ANGLE B / VALUE COMPARISON</text>
+  <rect x="489" y="274" width="106" height="140" rx="6" fill="#E8E6DF"/>
+  <text x="542" y="346" text-anchor="middle" fill="#646C78" font-family="sans-serif" font-size="12">Generic</text>
+  <rect x="605" y="274" width="106" height="140" rx="6" fill="#111315"/>
+  <text x="658" y="346" text-anchor="middle" fill="#5EEAD4" font-family="sans-serif" font-weight="600" font-size="12">Formulated</text>
+  <text x="465" y="492" fill="#FFFFFF" font-family="sans-serif" font-weight="600" font-size="16">Mid-Funnel Proof Carousel</text>
+  <text x="465" y="520" fill="#9CA3AF" font-family="sans-serif" font-size="13">Visual contrast templates built</text>
+  <text x="465" y="540" fill="#9CA3AF" font-family="sans-serif" font-size="13">for fast creative testing sprints.</text>
+  <rect x="465" y="588" width="270" height="44" rx="6" fill="#111315" stroke="#2D353C"/>
+  <text x="485" y="615" fill="#5EEAD4" font-family="monospace" font-size="11">FORMAT: STATIC + CAROUSEL</text>
+  <!-- Card 3: Offer Creative -->
+  <rect x="792" y="186" width="318" height="476" rx="12" fill="#181D21" stroke="#2D353C"/>
+  <rect x="816" y="210" width="270" height="240" rx="8" fill="#1E252B"/>
+  <text x="840" y="252" fill="#5EEAD4" font-family="monospace" font-size="11">ANGLE C / RETARGETING OFFER</text>
+  <text x="840" y="308" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="24">Complete Starter</text>
+  <text x="840" y="340" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="24">Routine Kit.</text>
+  <rect x="840" y="378" width="142" height="34" rx="5" fill="#0B6366"/>
+  <text x="911" y="399" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="600" font-size="11">Claim Bundle -></text>
+  <text x="816" y="492" fill="#FFFFFF" font-family="sans-serif" font-weight="600" font-size="16">Retargeting Conversion Pack</text>
+  <text x="816" y="520" fill="#9CA3AF" font-family="sans-serif" font-size="13">Direct-response layouts aligned</text>
+  <text x="816" y="540" fill="#9CA3AF" font-family="sans-serif" font-size="13">with landing page messaging.</text>
+  <rect x="816" y="588" width="270" height="44" rx="6" fill="#111315" stroke="#2D353C"/>
+  <text x="836" y="615" fill="#5EEAD4" font-family="monospace" font-size="11">FORMAT: DIRECT RESPONSE</text>
+</svg>

@@ -1,0 +1,82 @@
+backend:
+  name: github
+  repo: Eke-sims/Eke-sims.github.io
+  branch: main
+
+# Enables local editing without GitHub OAuth when running `npx decap-server`
+local_backend: true
+
+media_folder: "images/projects"
+public_folder: "./images/projects"
+
+collections:
+  - name: "portfolio"
+    label: "Portfolio"
+    files:
+      - name: "projects_catalog"
+        label: "Projects Catalog"
+        file: "data/projects.json"
+        fields:
+          - name: "categories"
+            label: "Categories"
+            widget: "list"
+            default:
+              - "All"
+              - "Websites & Landing Pages"
+              - "Sales Funnels"
+              - "AI Advertising & Creative"
+              - "Branding & Digital Design"
+              - "Automation & Integrations"
+          - name: "projects"
+            label: "Projects"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.category}})"
+            fields:
+              - { name: "slug", label: "URL Slug", widget: "string", hint: "Lowercase with hyphens, e.g. my-new-project" }
+              - { name: "title", label: "Project Title", widget: "string" }
+              - { name: "featured", label: "Featured on Homepage", widget: "boolean", default: false }
+              - name: "category"
+                label: "Category"
+                widget: "select"
+                options:
+                  - "Websites & Landing Pages"
+                  - "Sales Funnels"
+                  - "AI Advertising & Creative"
+                  - "Branding & Digital Design"
+                  - "Automation & Integrations"
+              - { name: "projectType", label: "Project Type", widget: "string", default: "Client Project" }
+              - { name: "industry", label: "Industry", widget: "string" }
+              - { name: "servicesProvided", label: "Services Provided", widget: "list" }
+              - { name: "thumbnail", label: "Thumbnail Image", widget: "image" }
+              - { name: "thumbnailAlt", label: "Thumbnail Alt Text", widget: "string" }
+              - { name: "shortDesc", label: "Short Description", widget: "text" }
+              - { name: "overview", label: "Overview", widget: "text" }
+              - { name: "challenge", label: "The Challenge", widget: "text" }
+              - { name: "strategy", label: "The Strategy", widget: "text" }
+              - { name: "process", label: "Design & Development Process", widget: "text" }
+              - { name: "solutionSummary", label: "Solution Summary", widget: "text" }
+              - name: "mockup"
+                label: "Interactive Mockup"
+                widget: "object"
+                fields:
+                  - { name: "url", label: "Display URL", widget: "string" }
+                  - { name: "headline", label: "Headline", widget: "string" }
+                  - { name: "subhead", label: "Subheadline", widget: "text" }
+                  - { name: "primaryAction", label: "Primary Button Label", widget: "string" }
+                  - { name: "secondaryAction", label: "Secondary Button Label", widget: "string" }
+                  - name: "highlights"
+                    label: "Highlights"
+                    widget: "list"
+                    fields:
+                      - { name: "label", label: "Label", widget: "string" }
+                      - { name: "value", label: "Value", widget: "string" }
+              - name: "gallery"
+                label: "Project Gallery"
+                widget: "list"
+                fields:
+                  - { name: "src", label: "Image", widget: "image" }
+                  - { name: "alt", label: "Alt Text", widget: "string" }
+                  - { name: "caption", label: "Caption", widget: "string" }
+              - { name: "technologies", label: "Technologies & Tools", widget: "list" }
+              - { name: "outcome", label: "Project Outcome", widget: "text" }
+              - { name: "externalUrl", label: "External URL (Optional)", widget: "string", required: false }

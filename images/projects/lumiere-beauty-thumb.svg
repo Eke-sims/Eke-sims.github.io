@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Solaia Botanicals beauty and lifestyle website concept">
+  <rect width="1200" height="750" fill="#F6F3ED"/>
+  <!-- Editorial Frame -->
+  <rect x="96" y="72" width="1008" height="606" rx="14" fill="#FFFFFF" stroke="#E2DDD3" stroke-width="1.5"/>
+  <!-- Top Bar -->
+  <text x="150" y="132" fill="#111315" font-family="Georgia, serif" font-size="22" letter-spacing="3">SOLAIA</text>
+  <text x="520" y="130" fill="#646C78" font-family="sans-serif" font-size="12">Formulations</text>
+  <text x="630" y="130" fill="#646C78" font-family="sans-serif" font-size="12">Rituals</text>
+  <text x="710" y="130" fill="#646C78" font-family="sans-serif" font-size="12">Journal</text>
+  <rect x="942" y="108" width="108" height="32" rx="16" fill="#111315"/>
+  <text x="996" y="128" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11">Shop Collection</text>
+  <line x1="150" y1="156" x2="1050" y2="156" stroke="#ECE8DF"/>
+  <!-- Split Editorial Composition -->
+  <text x="150" y="226" fill="#0B6366" font-family="monospace" font-size="11" letter-spacing="1.5">BEAUTY &amp; LIFESTYLE CONCEPT</text>
+  <text x="150" y="282" fill="#111315" font-family="Georgia, serif" font-size="44">Calm Skin.</text>
+  <text x="150" y="334" fill="#111315" font-family="Georgia, serif" font-size="44">Botanical Clarity.</text>
+  <text x="150" y="380" fill="#525866" font-family="sans-serif" font-size="15">An editorial storefront architecture pairing ingredient</text>
+  <text x="150" y="402" fill="#525866" font-family="sans-serif" font-size="15">transparency with guided routine bundles.</text>
+  <rect x="150" y="438" width="168" height="44" rx="6" fill="#0B6366"/>
+  <text x="234" y="465" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="600" font-size="13">Build Your Ritual</text>
+  <!-- Product Cards Visual -->
+  <rect x="640" y="196" width="194" height="292" rx="10" fill="#EFECE4"/>
+  <rect x="708" y="252" width="58" height="122" rx="8" fill="#0B6366"/>
+  <rect x="722" y="232" width="30" height="20" rx="3" fill="#111315"/>
+  <rect x="716" y="286" width="42" height="54" rx="2" fill="#FAF9F6"/>
+  <text x="664" y="430" fill="#111315" font-family="sans-serif" font-weight="600" font-size="14">Barrier Serum 01</text>
+  <text x="664" y="452" fill="#646C78" font-family="monospace" font-size="11">Niacinamide + Oat</text>
+  <rect x="856" y="196" width="194" height="292" rx="10" fill="#E6ECEB"/>
+  <rect x="916" y="276" width="74" height="98" rx="10" fill="#111315"/>
+  <rect x="926" y="258" width="54" height="18" rx="4" fill="#88919C"/>
+  <rect x="926" y="302" width="54" height="42" rx="2" fill="#FAF9F6"/>
+  <text x="880" y="430" fill="#111315" font-family="sans-serif" font-weight="600" font-size="14">Cloud Balm</text>
+  <text x="880" y="452" fill="#646C78" font-family="monospace" font-size="11">Ceramide Complex</text>
+  <!-- Bottom Feature Strip -->
+  <rect x="150" y="534" width="900" height="96" rx="8" fill="#FAF9F6" stroke="#E5E1D8"/>
+  <text x="184" y="574" fill="#646C78" font-family="monospace" font-size="11">01. GUIDED QUIZ</text>
+  <text x="184" y="598" fill="#111315" font-family="sans-serif" font-weight="600" font-size="14">Skin Profile Matcher</text>
+  <text x="484" y="574" fill="#646C78" font-family="monospace" font-size="11">02. INGREDIENT MATRIX</text>
+  <text x="484" y="598" fill="#111315" font-family="sans-serif" font-weight="600" font-size="14">Clean Clinical Breakdown</text>
+  <text x="784" y="574" fill="#646C78" font-family="monospace" font-size="11">03. RETENTION</text>
+  <text x="784" y="598" fill="#0B6366" font-family="sans-serif" font-weight="600" font-size="14">Refill Subscription UX</text>
+</svg>

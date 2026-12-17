@@ -1,0 +1,429 @@
+{
+  "categories": [
+    "All",
+    "Websites & Landing Pages",
+    "Sales Funnels",
+    "AI Advertising & Creative",
+    "Branding & Digital Design",
+    "Automation & Integrations"
+  ],
+  "projects": [
+    {
+      "slug": "veloce-automotive-redesign",
+      "title": "Veloce Motors — Showroom Website Redesign",
+      "featured": true,
+      "category": "Websites & Landing Pages",
+      "projectType": "Concept Project (Redesign Proposal)",
+      "industry": "Automotive & Mobility",
+      "servicesProvided": [
+        "UX Strategy & Information Architecture",
+        "Responsive Website Design",
+        "Frontend Engineering"
+      ],
+      "thumbnail": "./images/projects/apex-auto-thumb.svg",
+      "thumbnailAlt": "Veloce Motors dark editorial automotive website redesign concept",
+      "shortDesc": "A conversion-focused automotive showroom concept replacing cluttered dealer listings with an editorial vehicle discovery and test-drive booking experience.",
+      "overview": "Independent dealerships and specialty automotive brands often lose high-intent buyers on outdated, ad-heavy websites. This concept redesign demonstrates how a calm, precision-led interface can elevate brand perception while simplifying vehicle comparison and showroom scheduling.",
+      "challenge": "Traditional automotive websites bury key vehicle specifications beneath pop-ups, dense filter sidebars, and inconsistent photography, creating friction for mobile buyers researching on the go.",
+      "strategy": "Restructure the browsing journey around three clear buyer questions: model availability, transparent performance/pricing tiers, and an instant two-step test-drive reservation flow.",
+      "process": "Audited common dealership UX bottlenecks, established a dark carbon + studio-teal visual system with crisp monospace technical callouts, and engineered responsive desktop and mobile viewport layouts.",
+      "solutionSummary": "An editorial showroom homepage and model-explorer interface featuring instant spec filtering, transparent acquisition options, and a friction-free test-drive concierge booking panel.",
+      "mockup": {
+        "url": "veloce-motors.concept",
+        "headline": "Precision Engineering. Effortless Acquisition.",
+        "subhead": "Curated performance inventory with transparent financing tiers and same-week showroom scheduling.",
+        "primaryAction": "Explore Fleet",
+        "secondaryAction": "Reserve Viewing",
+        "highlights": [
+          {
+            "label": "Discovery",
+            "value": "Instant drivetrain & spec filters"
+          },
+          {
+            "label": "Conversion",
+            "value": "2-step concierge test-drive flow"
+          },
+          {
+            "label": "Mobile UX",
+            "value": "Thumb-friendly spec comparison cards"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "./images/projects/apex-auto-thumb.svg",
+          "alt": "Veloce Motors desktop showroom interface concept",
+          "caption": "Desktop hero composition, spec filter strip, and architectural buyer journey."
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS Grid",
+        "JavaScript",
+        "UX Architecture",
+        "Responsive Design"
+      ],
+      "outcome": "Self-initiated concept project demonstrating how automotive and high-ticket service brands can pair premium visual positioning with streamlined lead capture.",
+      "externalUrl": null
+    },
+    {
+      "slug": "northstar-hvac-funnel",
+      "title": "Northstar Climate — HVAC Lead & Dispatch Funnel",
+      "featured": true,
+      "category": "Sales Funnels",
+      "projectType": "Concept Project (Funnel Architecture)",
+      "industry": "Home Services / HVAC",
+      "servicesProvided": [
+        "Sales Funnel Architecture",
+        "GoHighLevel Workflow Design",
+        "Landing Page Copy & UX"
+      ],
+      "thumbnail": "./images/projects/climatecraft-hvac-thumb.svg",
+      "thumbnailAlt": "Northstar Climate HVAC multi-step qualification funnel and dispatch pipeline concept",
+      "shortDesc": "A dedicated service-area sales funnel designed to qualify emergency repair and replacement enquiries before routing directly into technician dispatch.",
+      "overview": "Home-service businesses running paid search or local social ads often send prospects to generic contact pages where urgent requests sit unanswered. This concept models a purpose-built HVAC acquisition funnel backed by GoHighLevel automation.",
+      "challenge": "General contractor websites treat emergency AC breakdowns and routine seasonal tune-ups identically, leading to missed calls, slow follow-ups, and unqualified quote requests.",
+      "strategy": "Separate urgent repair traffic from system-replacement leads at Step 1 using a guided three-question diagnostic qualifier, paired with instant SMS confirmation and calendar routing.",
+      "process": "Mapped the local buyer decision path from ad click to booked appointment, drafted urgency-led copy blocks, and designed the GoHighLevel pipeline stages and missed-call text-back sequence.",
+      "solutionSummary": "A focused single-purpose landing funnel featuring an interactive service qualifier, local trust indicators, and automated CRM stage transitions.",
+      "mockup": {
+        "url": "northstar-climate.funnel",
+        "headline": "Same-Day Climate Diagnostics & Repair.",
+        "subhead": "Select your system issue and ZIP code to view immediate technician availability.",
+        "primaryAction": "Check Dispatch Slots",
+        "secondaryAction": "Request Replacement Estimate",
+        "highlights": [
+          {
+            "label": "Step 01",
+            "value": "Service urgency & issue triage"
+          },
+          {
+            "label": "Step 02",
+            "value": "GoHighLevel SMS & missed-call trigger"
+          },
+          {
+            "label": "Step 03",
+            "value": "Direct dispatch calendar sync"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "./images/projects/climatecraft-hvac-thumb.svg",
+          "alt": "Northstar Climate HVAC landing page qualifier and GoHighLevel pipeline diagram",
+          "caption": "Multi-step homeowner qualifier paired with automated GoHighLevel dispatch routing."
+        }
+      ],
+      "technologies": [
+        "GoHighLevel",
+        "Funnel UX",
+        "Conversion Copywriting",
+        "SMS Automation",
+        "HTML/CSS"
+      ],
+      "outcome": "Concept blueprint illustrating how local service businesses can eliminate lead leakage between ad spend, qualification, and booked field appointments.",
+      "externalUrl": null
+    },
+    {
+      "slug": "solaia-botanicals-storefront",
+      "title": "Solaia Botanicals — Beauty & Lifestyle Flagship",
+      "featured": true,
+      "category": "Websites & Landing Pages",
+      "projectType": "Concept Project",
+      "industry": "Beauty, Skincare & Lifestyle",
+      "servicesProvided": [
+        "Brand & Editorial Web Design",
+        "Product Storytelling UX",
+        "Conversion Flow Design"
+      ],
+      "thumbnail": "./images/projects/lumiere-beauty-thumb.svg",
+      "thumbnailAlt": "Solaia Botanicals minimalist beauty and skincare storefront concept",
+      "shortDesc": "An editorial beauty and lifestyle web concept pairing calm visual storytelling with a guided skin-routine builder and subscription UX.",
+      "overview": "Beauty and wellness brands compete heavily on trust and ingredient clarity. This concept explores a restrained, editorial storefront structure that educates first-time visitors without overwhelming them.",
+      "challenge": "Many lifestyle e-commerce sites rely on aggressive discount banners and crowded product grids that erode brand value and leave shoppers unsure which formulation fits their needs.",
+      "strategy": "Lead with calm editorial typography, clear formulation transparency, and a guided routine-matching entry point designed to increase buyer confidence.",
+      "process": "Defined a warm alabaster and deep-teal palette, structured modular product spotlight cards, and mapped a simplified routine-bundle checkout flow.",
+      "solutionSummary": "A clean lifestyle flagship concept integrating brand narrative, clinical ingredient breakdowns, and frictionless routine selection.",
+      "mockup": {
+        "url": "solaia-botanicals.concept",
+        "headline": "Calm Skin. Botanical Clarity.",
+        "subhead": "Barrier-first formulations backed by transparent ingredient ratios and guided daily rituals.",
+        "primaryAction": "Build Your Ritual",
+        "secondaryAction": "Explore Formulations",
+        "highlights": [
+          {
+            "label": "Guidance",
+            "value": "Interactive Skin Profile Matcher"
+          },
+          {
+            "label": "Trust",
+            "value": "Clear active-ingredient matrix"
+          },
+          {
+            "label": "Retention",
+            "value": "Built-in refill cadence selector"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "./images/projects/lumiere-beauty-thumb.svg",
+          "alt": "Solaia Botanicals editorial homepage and product card system",
+          "caption": "Warm editorial layout with product showcase cards and guided routine navigation."
+        }
+      ],
+      "technologies": [
+        "UI/UX Design",
+        "Editorial Typography",
+        "Responsive Grid",
+        "Design Systems"
+      ],
+      "outcome": "Concept case study demonstrating high-trust digital brand positioning for beauty, wellness, and lifestyle founders.",
+      "externalUrl": null
+    },
+    {
+      "slug": "leadsync-crm-automation",
+      "title": "LeadSync Ops — AI Triage & CRM Integration System",
+      "featured": true,
+      "category": "Automation & Integrations",
+      "projectType": "Concept Project (System Blueprint)",
+      "industry": "B2B Services & Consulting",
+      "servicesProvided": [
+        "AI Workflow Automation",
+        "CRM & Calendar Integration",
+        "Process Optimisation"
+      ],
+      "thumbnail": "./images/projects/ops-automation-thumb.svg",
+      "thumbnailAlt": "LeadSync Ops AI triage and GoHighLevel CRM integration workflow diagram",
+      "shortDesc": "An automated intake architecture connecting website enquiries, AI-assisted scope summarization, GoHighLevel pipelines, and instant prospect follow-up.",
+      "overview": "Consultants, agencies, and service teams lose momentum when enquiry form submissions sit in an inbox waiting for manual review, tagging, and calendar links. This blueprint designs a reliable automated bridge.",
+      "challenge": "Manual lead intake creates inconsistent response times, messy CRM records, and hours of repetitive copy-pasting between forms, spreadsheets, email, and scheduling tools.",
+      "strategy": "Validate enquiry payloads at submission, route structured project briefs through an AI summarization step, update the CRM deal stage automatically, and trigger tailored confirmation messages.",
+      "process": "Documented every operational handoff, defined clean webhook schemas, designed fallback error handling, and mapped automated Slack/email team summaries alongside client-facing reminders.",
+      "solutionSummary": "A modular integration architecture linking web capture forms, AI qualification parsing, GoHighLevel CRM pipelines, and automated multi-channel follow-ups.",
+      "mockup": {
+        "url": "leadsync-ops.blueprint",
+        "headline": "Zero Manual Lead Handoffs.",
+        "subhead": "Automated webhook capture, AI brief parsing, CRM pipeline tagging, and instant booking confirmations.",
+        "primaryAction": "Inspect Architecture",
+        "secondaryAction": "Request Custom Build",
+        "highlights": [
+          {
+            "label": "Trigger",
+            "value": "Validated form + UTM metadata"
+          },
+          {
+            "label": "Intelligence",
+            "value": "AI scope & budget classification"
+          },
+          {
+            "label": "Execution",
+            "value": "GoHighLevel deal + SMS/Email sync"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "./images/projects/ops-automation-thumb.svg",
+          "alt": "LeadSync Ops end-to-end automation node map",
+          "caption": "Full data flow from website form trigger through AI qualification to CRM actions."
+        }
+      ],
+      "technologies": [
+        "GoHighLevel",
+        "Webhooks",
+        "Make / n8n",
+        "AI Prompt Pipelines",
+        "JSON Schemas"
+      ],
+      "outcome": "Reference architecture demonstrating how growing businesses can eliminate manual intake admin while responding to prospects within minutes.",
+      "externalUrl": null
+    },
+    {
+      "slug": "kinetic-ai-ad-system",
+      "title": "Kinetic Studio — AI-Assisted Ad Creative Framework",
+      "featured": false,
+      "category": "AI Advertising & Creative",
+      "projectType": "Concept Project",
+      "industry": "D2C & Digital Campaigns",
+      "servicesProvided": [
+        "AI Advertising Concepts",
+        "Creative Direction",
+        "Paid Social Messaging Matrix"
+      ],
+      "thumbnail": "./images/projects/ai-campaign-thumb.svg",
+      "thumbnailAlt": "Kinetic Studio modular AI advertising creative matrix across 3 funnel stages",
+      "shortDesc": "A structured ad creative system pairing AI-assisted visual concepts with funnel-stage messaging angles for rapid Meta and TikTok testing.",
+      "overview": "Running paid ads with a single creative angle quickly hits diminishing returns. This concept establishes a repeatable framework for producing visually cohesive ad variations mapped directly to buyer awareness stages.",
+      "challenge": "Many AI-generated ad concepts look disconnected from the brand and fail to match the headline promise on the destination landing page.",
+      "strategy": "Organize creative production into three distinct funnel angles—Problem Hook, Value Comparison, and Retargeting Offer—using strict layout grids and consistent typography.",
+      "process": "Developed angle-specific copy hooks, designed 4:5 and 9:16 modular creative templates, and aligned every ad visual with matching landing-page messaging.",
+      "solutionSummary": "A campaign-ready creative matrix enabling rapid visual testing while maintaining tight brand discipline.",
+      "mockup": {
+        "url": "kinetic-ads.framework",
+        "headline": "Creative Velocity Without Brand Drift.",
+        "subhead": "Three structured ad angles designed for top-of-funnel discovery, comparison, and retargeting.",
+        "primaryAction": "View Creative Matrix",
+        "secondaryAction": "Discuss Campaign Creative",
+        "highlights": [
+          {
+            "label": "Top of Funnel",
+            "value": "Problem-aware scroll-stop hooks"
+          },
+          {
+            "label": "Mid Funnel",
+            "value": "Side-by-side value comparison cards"
+          },
+          {
+            "label": "Retargeting",
+            "value": "Offer & objection-handling layouts"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "./images/projects/ai-campaign-thumb.svg",
+          "alt": "Three-stage AI advertising creative matrix",
+          "caption": "Modular creative templates covering Awareness, Comparison, and Retargeting stages."
+        }
+      ],
+      "technologies": [
+        "AI Creative Workflows",
+        "Ad Copy Strategy",
+        "Visual Direction",
+        "Meta & TikTok Formats"
+      ],
+      "outcome": "Concept showcase highlighting how AI-assisted creative direction accelerates campaign testing while preserving brand consistency.",
+      "externalUrl": null
+    },
+    {
+      "slug": "afro-gods-web3-showcase",
+      "title": "Afro-Gods — Personal NFT Collection Web Showcase",
+      "featured": false,
+      "category": "Websites & Landing Pages",
+      "projectType": "Personal Build (Genuine Repo)",
+      "industry": "Digital Collectibles & Web3",
+      "servicesProvided": [
+        "Frontend Development",
+        "UI Layout & Presentation",
+        "Responsive Web Implementation"
+      ],
+      "thumbnail": "./images/3.jpg",
+      "thumbnailAlt": "Afro-Gods custom digital collectible showcase artwork",
+      "shortDesc": "A self-initiated web project built to showcase and host a personal NFT artwork collection independently without relying solely on third-party marketplaces.",
+      "overview": "Built and published in my personal GitHub repository (Eke-sims/afro-gods), this project explored owning the presentation layer for digital collectibles directly on a custom frontend interface.",
+      "challenge": "Third-party marketplaces standardize every collection into identical templates, stripping away custom storytelling and brand ownership.",
+      "strategy": "Create a dedicated web storefront layout where artwork, collection lore, and direct ownership links live in a focused browser experience.",
+      "process": "Designed the layout structure, integrated custom digital artwork assets, and published the source code openly on GitHub.",
+      "solutionSummary": "A lightweight, custom frontend showcase giving creators full control over how their digital collection is presented online.",
+      "mockup": {
+        "url": "github.com/Eke-sims/afro-gods",
+        "headline": "Independent Digital Collectible Showcase.",
+        "subhead": "Custom frontend gallery built to present artwork and collection identity outside generic marketplace templates.",
+        "primaryAction": "View GitHub Repo",
+        "secondaryAction": "Start Similar Project",
+        "highlights": [
+          {
+            "label": "Type",
+            "value": "Genuine Personal GitHub Build"
+          },
+          {
+            "label": "Focus",
+            "value": "Custom presentation & frontend ownership"
+          },
+          {
+            "label": "Repository",
+            "value": "github.com/Eke-sims/afro-gods"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "./images/3.jpg",
+          "alt": "Digital collectible centerpiece artwork from Afro-Gods project",
+          "caption": "Original digital collectible artwork featured in the Afro-Gods repository."
+        }
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "GitHub"
+      ],
+      "outcome": "Completed personal exploration published on GitHub, strengthening foundational frontend structuring and visual asset presentation.",
+      "externalUrl": "https://github.com/Eke-sims/afro-gods"
+    },
+    {
+      "slug": "vector-portrait-brand-direction",
+      "title": "Custom Vector Portraiture & Visual Identity Series",
+      "featured": false,
+      "category": "Branding & Digital Design",
+      "projectType": "Creative Archive (Genuine Artwork)",
+      "industry": "Entertainment, Creators & Personal Brands",
+      "servicesProvided": [
+        "Digital Vector Illustration",
+        "Color & Visual Direction",
+        "Social Media Creative Assets"
+      ],
+      "thumbnail": "./images/Wizkid.png",
+      "thumbnailAlt": "Custom vector portrait illustration by Eke Timileyin",
+      "shortDesc": "A collection of original vector portrait illustrations crafted to explore bold silhouette contrast, skin-tone shading, and distinctive visual storytelling.",
+      "overview": "Before expanding into full-stack digital solutions, conversion systems, and automation, I honed my eye for composition, color balance, and detail through custom vector portraiture.",
+      "challenge": "Translating expressive photographic subjects into crisp, scalable vector compositions that retain personality across social feeds and digital merch.",
+      "strategy": "Combine layered vector linework, deliberate flat-color backgrounds, and sharp lighting highlights so each portrait commands attention even at small mobile thumbnail sizes.",
+      "process": "Sketched silhouette contours, built multi-tone vector shading layers, and exported clean high-resolution assets for digital presentation.",
+      "solutionSummary": "A cohesive archive of six original vector portrait studies demonstrating visual discipline that now informs my brand direction and advertising creative work.",
+      "mockup": {
+        "url": "eke-sims.github.io/archive",
+        "headline": "Visual Craft Rooted in Precision Illustration.",
+        "subhead": "Original vector portraiture exploring lighting, color contrast, and clean digital linework.",
+        "primaryAction": "Browse Gallery",
+        "secondaryAction": "Commission Creative Direction",
+        "highlights": [
+          {
+            "label": "Origin",
+            "value": "Genuine personal vector artworks"
+          },
+          {
+            "label": "Craft",
+            "value": "Layered shading & crisp linework"
+          },
+          {
+            "label": "Application",
+            "value": "Creator branding & social visuals"
+          }
+        ]
+      },
+      "gallery": [
+        {
+          "src": "./images/Wizkid.png",
+          "alt": "Original vector portrait study 01",
+          "caption": "Vector portrait study exploring bold green backdrop contrast and highlight detail."
+        },
+        {
+          "src": "./images/Drake-01.png",
+          "alt": "Original vector portrait study 02",
+          "caption": "Layered vector shading and typographic emblem integration."
+        },
+        {
+          "src": "./images/FALZDBG1-01.png",
+          "alt": "Original vector portrait study 03",
+          "caption": "Clean editorial vector portraiture with warm-cool color balance."
+        },
+        {
+          "src": "./images/Rudebwoy2-01.png",
+          "alt": "Original vector portrait study 04",
+          "caption": "Dual-subject vector composition with vibrant primary contrast."
+        }
+      ],
+      "technologies": [
+        "Vector Illustration",
+        "Visual Composition",
+        "Color Direction",
+        "Digital Art"
+      ],
+      "outcome": "Genuine creative archive that established the visual rigor behind my current web design, brand communication, and ad creative services.",
+      "externalUrl": null
+    }
+  ]
+}
